@@ -21,15 +21,12 @@
 
 ```text
 年度利息計算機/
-├─ src/
-│  └─ main/
-│     ├─ java/
-│     │  ├─ module-info.java
-│     │  └─ tw/ji3ap7/interestcalculator/InterestCalculatorApp.java
-│     └─ resources/style.css
-├─ screenshots/       執行畫面截圖
-├─ nbactions.xml      NetBeans 的 JavaFX Run 設定
-├─ pom.xml            Maven 與 JavaFX 設定
+├─ src/main/java/              Java 原始碼
+├─ src/main/resources/         CSS 樣式
+├─ screenshots/                執行畫面截圖
+├─ videos/                     操作影片
+├─ nbactions.xml               NetBeans 的 JavaFX Run 設定
+├─ pom.xml                     Maven 與 JavaFX 設定
 └─ README.md
 ```
 
@@ -52,16 +49,16 @@
 
 ## 操作影片
 
-（請將你錄製的操作影片連結貼在這裡。）
+[觀看年度利息計算機操作影片](videos/年度利息計算機操作影片.mp4)
 
 ## 執行畫面
 
 請將程式截圖放入 `screenshots` 資料夾，再於此處加入圖片，例如：
 
 ```markdown
-![年度利息計算器執行畫面](screenshots/app.png)
+![年度利息計算機執行畫面](screenshots/app.png)
 ```
 
-## 上傳到 GitHub
+## 作者
 
-建立或開啟你要使用的 GitHub repository，再將本資料夾中的專案檔案上傳。請不要上傳 `target` 建置資料夾；`.gitignore` 已將它排除。
+C115118232 曾品諺
