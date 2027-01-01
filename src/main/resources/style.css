@@ -1,0 +1,66 @@
+.app-background {
+    -fx-background-color: #f3f6fb;
+    -fx-font-family: "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+    -fx-font-size: 14px;
+}
+.page-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #15243b;
+}
+.section-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1c2b43;
+}
+.muted { -fx-text-fill: #77849a; }
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #35445c;
+}
+.card, .summary-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14px;
+    -fx-border-color: #e5eaf2;
+    -fx-border-radius: 14px;
+}
+.text-field {
+    -fx-background-color: #fbfcfe;
+    -fx-border-color: #dce3ed;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 12px;
+}
+.text-field:focused { -fx-border-color: #5278d7; }
+.radio-button { -fx-text-fill: #34445c; }
+.radio-button .radio { -fx-border-color: #8795aa; -fx-background-color: white; }
+.slider .track { -fx-background-color: #dce4f1; }
+.slider .thumb { -fx-background-color: #5579d9; }
+.year-value { -fx-font-weight: bold; -fx-text-fill: #395fbf; -fx-min-width: 42px; }
+.primary-button {
+    -fx-background-color: #4268c6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+.primary-button:hover { -fx-background-color: #3458b4; }
+.summary-card { -fx-border-color: #e5eaf2; }
+.amount-line { -fx-text-fill: #758299; }
+.amount-line .label:first-child {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e3152;
+}
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #e7ebf2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+.table-view .column-header-background { -fx-background-color: #f4f7fc; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #f4f7fc; -fx-size: 38px; }
+.table-view .column-header .label { -fx-text-fill: #53627a; -fx-font-weight: bold; }
+.table-row-cell { -fx-cell-size: 39px; -fx-border-color: transparent transparent #f0f2f6 transparent; }
